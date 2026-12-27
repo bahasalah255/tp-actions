@@ -6,6 +6,6 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/.............@v5
-      - run: test -s ..........
-      - run: grep -q ".........." index.html
+      - uses: actions/checkout@v5
+      - run: test -s index.html
+      - run: grep -q "<h1>" index.html
