@@ -3,8 +3,9 @@ name: CI/CD
 on: [push, workflow_dispatch]
 
 jobs:
-  hello:
+  test:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Bonjour depuis le runner"
-      - run: uname -a
+      - uses: actions/.............@v5
+      - run: test -s ..........
+      - run: grep -q ".........." index.html
